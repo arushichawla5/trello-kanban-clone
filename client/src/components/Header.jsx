@@ -5,7 +5,7 @@ export const Header = ({ activeBoardData, onAddTask, hasColumns }) => (
   <header className="h-24 bg-white dark:bg-[#2b2c37] border-b border-[#e4ebfa] dark:border-[#3e3f4e] flex items-center justify-between px-8">
 
    <h2 className="text-xl font-bold">
-  {activeBoardData?.name || "No Board Selected"}
+  {activeBoardData?.name || " No Board Selected"}
 </h2>
 
     <div className="flex items-center gap-4">
